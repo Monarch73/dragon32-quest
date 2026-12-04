@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Quest.Core/Quest.Core.csproj" />
+  <Project Path="Quest.Console/Quest.Console.csproj" />
+  <Project Path="Quest.Tests/Quest.Tests.csproj" />
+</Solution>
